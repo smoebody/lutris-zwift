@@ -166,7 +166,7 @@ jobs:
               -e "s|@PROJECT_NOTE@||g" \
               public/index.html
           find public -type f | sort
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public
       - id: deploy
